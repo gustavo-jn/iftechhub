@@ -1,0 +1,83 @@
+/* Páginas públicas do projeto de extensão. */
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+.skip-link { position: fixed; top: -5rem; left: 1rem; z-index: 2000; padding: .8rem 1rem; background: #fff; color: #2d523a; }
+.skip-link:focus { top: 1rem; }
+:focus-visible { outline: 3px solid #ad7726; outline-offset: 4px; }
+.navbar .nav-link[aria-current="page"] { text-decoration: underline; text-underline-offset: .4rem; }
+.project-hero { padding: 4.5rem 0 3.5rem; background: #edf4ed; border-bottom: 1px solid #d7e4d8; }
+.demandante-hero {
+  background-image: linear-gradient(90deg, rgba(237, 244, 237, .82) 0%, rgba(237, 244, 237, .65) 55%, rgba(237, 244, 237, .28) 100%), url('../img/milgraus/milgrauslogo/WhatsApp Image 2026-11-21 at 13.49.56 (1).jpeg');
+  background-size: cover;
+  background-position: center 62%;
+}
+.project-eyebrow { color: #365c3c; font-size: .875rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; margin-bottom: 1rem; }
+.project-hero h1 { max-width: 850px; color: var(--green-dark); font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 700; line-height: 1.12; margin-bottom: 1.3rem; }
+.project-lead { max-width: 760px; font-size: 1.15rem; line-height: 1.75; }
+.project-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.project-actions .btn { padding: .75rem 1.1rem; }
+.project-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0 0; }
+.project-facts div { border-top: 2px solid #a5c4a8; padding-top: .9rem; }
+.project-facts dt { font-size: .875rem; color: #46604b; margin-bottom: .3rem; }
+.project-facts dd { font-weight: 700; margin: 0; }
+.project-section { padding: 3.5rem 0; }
+.project-section.alt { background: #f1f5f1; }
+.project-section h2 { color: var(--green-dark); font-size: clamp(1.65rem, 3vw, 2.1rem); font-weight: 700; margin-bottom: 1.2rem; }
+.project-section h3 { color: var(--green-dark); font-size: 1.25rem; font-weight: 700; }
+.project-section p, .project-section li { line-height: 1.75; }
+.section-intro { max-width: 780px; margin-bottom: 1.75rem; }
+.project-nav { padding: 1rem 0; border-bottom: 1px solid #d7e4d8; background: #fff; }
+.project-nav .container { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; }
+.project-nav a { color: #2d523a; font-weight: 600; text-underline-offset: .25rem; padding: .3rem 0; }
+.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.project-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-card { background: #fff; padding: 1.65rem; border: 1px solid #d9e3d9; border-radius: 12px; }
+.project-card p:last-child { margin-bottom: 0; }
+.project-card .project-eyebrow { margin-bottom: .7rem; }
+.project-card a, .project-section a:not(.btn) { color: #2d523a; text-underline-offset: .2rem; }
+.project-table-wrap { overflow-x: auto; border: 1px solid #d7e1d7; border-radius: 10px; background: #fff; }
+.project-table { width: 100%; min-width: 640px; border-collapse: collapse; line-height: 1.6; }
+.project-table caption { padding: 1rem; color: #465648; caption-side: top; font-size: .95rem; }
+.project-table th, .project-table td { text-align: left; padding: .95rem 1rem; border-bottom: 1px solid #e0e7e0; vertical-align: top; }
+.project-table thead { background: #2d523a; color: #fff; }
+.project-table tbody th { color: #2d523a; white-space: nowrap; }
+.project-table tr:last-child > * { border-bottom: 0; }
+.project-table tbody tr:nth-child(even) { background: #f5f8f5; }
+.project-table .task-owner { min-width: 140px; }
+.document-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 1.5rem; }
+.document-links a { font-weight: 600; }
+.source-note { color: #4e5b50; font-size: .95rem; margin-top: 1rem; }
+.project-notice { padding: 1.2rem 1.4rem; border-left: 4px solid #64845d; background: #e9f0e8; border-radius: 0 8px 8px 0; }
+.project-notice p:last-child { margin-bottom: 0; }
+.sprint { margin-top: 2rem; padding: 2rem; border: 1px solid #d7e1d7; background: #fff; border-radius: 12px; }
+.sprint-heading { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; }
+.sprint-heading h3 { font-size: 1.6rem; margin-bottom: .35rem; }
+.sprint-period { margin-bottom: 0; color: #506552; }
+.project-status { border: 1px solid #a9c4a8; background: #edf4ed; color: #2d523a; border-radius: 30px; padding: .4rem .85rem; font-size: .875rem; font-weight: 700; }
+.sprint details { margin-top: 1.5rem; }
+.sprint summary { cursor: pointer; color: #2d523a; font-weight: 700; padding: .8rem 0; }
+.sprint details[open] summary { margin-bottom: .75rem; }
+.meeting-list { list-style: none; padding: 0; margin: 0; }
+.meeting-list li { border-left: 3px solid #a5c4a8; padding: 0 0 2rem 1.5rem; }
+.meeting-list li:last-child { padding-bottom: 0; }
+.meeting-list time { font-weight: 700; color: #2d523a; }
+.photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.photo-grid figure { margin: 0; }
+.photo-grid a { display: block; border-radius: 10px; overflow: hidden; background: #e4ebe3; }
+.photo-grid img { width: 100%; height: 260px; object-fit: cover; transition: transform .2s; }
+.photo-grid a:hover img { transform: scale(1.03); }
+.photo-grid figcaption { font-size: .9rem; line-height: 1.6; margin-top: .75rem; color: #4e5b50; }
+.project-footer a { color: #fff; margin: 0 .65rem; text-underline-offset: .25rem; }
+.project-footer p { margin: .8rem 0 0; }
+.entrevista-resumo-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+@media (max-width: 991.98px) { .navbar-collapse.is-open { display: block; } }
+@media (max-width: 767.98px) {
+  .project-hero { padding: 3rem 0 2.5rem; }
+  .demandante-hero { background-image: linear-gradient(rgba(237, 244, 237, .72), rgba(237, 244, 237, .72)), url('../img/milgraus/milgrauslogo/WhatsApp Image 2026-11-21 at 13.49.56 (1).jpeg'); }
+  .project-facts, .project-grid, .project-grid.two, .photo-grid { grid-template-columns: 1fr; }
+  .project-section { padding: 2.5rem 0; }
+  .sprint { padding: 1.25rem; }
+  .project-table th, .project-table td { padding: .75rem; }
+  .photo-grid img { height: 300px; }
+  .project-footer a { display: inline-block; margin: .4rem .65rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }

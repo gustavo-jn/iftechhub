@@ -16,8 +16,9 @@
   <link rel="stylesheet" href="css/servicos.css">
   <link rel="stylesheet" href="css/swot.css">
   <link rel="stylesheet" href="css/membros.css">
-  <link rel="stylesheet" href="css/demandantes.css?v=20260908-1">
-  <link rel="stylesheet" href="css/participante.css">
+  <link rel="stylesheet" href="css/projeto.css">
+  <meta name="description" content="Conheça a IFTechHub, nossa equipe, serviços e o projeto de extensão desenvolvido para a MIL GRAUS.">
+  <script src="js/site.js" defer></script>
 
 
   <link rel="shortcut icon" href="img/fivicon/fivicon.png" type="image/x-icon">
@@ -25,31 +26,31 @@
 
 <body>
 
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <!-- Navbar -->
   <header class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
     <div class="container">
       <a class="navbar-brand fw-bold" href="index.html">IFTechHub</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <button class="navbar-toggler" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir ou fechar menu">
         <span class="navbar-toggler-icon"></span>
       </button>
 
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Startup</a></li>
           <li class="nav-item"><a class="nav-link" href="#missao">Nossa missão</a></li>
           <li class="nav-item"><a class="nav-link" href="#equipe">Equipe</a></li>
-          <li class="nav-item"><a class="nav-link" href="#servicos">Servicos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#demandantes">Demandantes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
           <li class="nav-item"><a class="nav-link" href="#diferenciais">Diferenciais</a></li>
           <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
-          <li class="nav-item ms-lg-2">
-            <a class="btn btn-outline-light btn-sm fw-bold" href="area-participante.html">Área do Participante</a>
-          </li>
+          <li class="nav-item ms-lg-3"><a class="nav-link" href="demandantes.html">Demandantes</a></li>
+          <li class="nav-item"><a class="nav-link" href="desenvolvimento.html">Desenvolvimento</a></li>
         </ul>
       </div>
     </div>
   </header>
 
+<main id="conteudo">
 <!-- Hero -->
 <section class="hero" style="background-image: url('img/index/logo.png');">
   <div class="hero-overlay"></div>
@@ -248,31 +249,6 @@
 
 </section>
 
-<!-- Demandantes -->
-<section id="demandantes" class="py-5">
-  <div class="container" style="max-width: 1100px;">
-    <h2 class="text-center mb-4">Demandantes</h2>
-    <p class="text-center mb-5 demandantes-intro">
-      Conheça a experiência de quem já confiou na IFTechHub para transformar suas ideias em soluções digitais.
-    </p>
-    <div class="demandantes-wrapper">
-      <a href="demandantes/cliente-1.html" class="demandante-card">
-        <div class="demandante-thumb">
-          <img src="https://img.youtube.com/vi/fAxshQX1a_c/hqdefault.jpg" alt="Depoimento de Pedro">
-          <span class="demandante-play"><i class="fas fa-play"></i></span>
-        </div>
-        <div class="demandante-info">
-          <h3 class="demandante-nome">Depoimento de Pedro</h3>
-          <p class="demandante-texto">
-            Pedro atua há 10 anos com refrigeração e climatização residencial, comercial e industrial, e conta como a parceria com a IFTechHub abre novos mercados para o seu negócio.
-          </p>
-          <span class="demandante-link">Ver entrevista completa <i class="fas fa-arrow-right"></i></span>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
   <!-- Diferenciais -->
     <section id="diferenciais" class="py-5 bg-light">
       <h2 class="text-center mb-5">Diferenciais</h2>
@@ -363,22 +339,15 @@
           </div>
         </div>
       </div>
-    </div>
-
-    </div>
   </div>
 </section>
 
+</main>
   <!-- Footer -->
-  <footer class="py-4 bg-primary text-white">
-    <div class="container text-center">
-      <strong>© 2025 IFTechHub</strong>
-    </div>
-  </footer>
-</body>
-</html>
+<footer class="py-4 bg-primary text-white project-footer"><div class="container text-center"><strong>IFTechHub · Projeto de extensão</strong><p><a href="index.html">Startup</a><a href="demandantes.html">Demandantes</a><a href="desenvolvimento.html">Desenvolvimento</a></p><p>© 2026 IFTechHub</p></div></footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
 
 <script>
 (function () {
@@ -492,3 +461,5 @@
   });
 })();
 </script>
+</body>
+</html>
